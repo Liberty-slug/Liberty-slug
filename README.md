@@ -10,6 +10,12 @@ I design and ship end-to-end products: APIs, admin dashboards, web apps, and cro
 - **Glorem / GlorVault**: web apps and APIs for secure digital asset and records management
 - **Result Processing & Accommodation portals**: university systems for results computation and hostel allocation
 
+### 📌 Featured public projects
+- [forge-icon](https://github.com/Liberty-slug/forge-icon): icon toolkit built with TypeScript (MIT)
+- [Testpilot-Biometric-Service](https://github.com/Liberty-slug/Testpilot-Biometric-Service): biometric verification service for TestPilot (C#)
+- [Real-Estate-Landing-Page](https://github.com/Liberty-slug/Real-Estate-Landing-Page): responsive real estate landing page
+- [To-Do-list-app-with-time-scheduled-alarm](https://github.com/Liberty-slug/To-Do-list-app-with-time-scheduled-alarm): to-do app with scheduled alarm reminders
+
 ### 🛠️ Tech stack
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
